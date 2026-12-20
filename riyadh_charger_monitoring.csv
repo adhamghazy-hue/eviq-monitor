@@ -17,3 +17,7 @@ Timestamp,Riyadh_Locations_Found,Live_Status_Count,Notes
 2026-12-20 12:34:53,0,1,Success
 2026-12-20 13:45:19,0,1,Success
 2026-12-20 14:41:33,0,1,Success
+2026-12-20 15:29:46,Error,Error,"Page.goto: net::ERR_NAME_NOT_RESOLVED at https://eviq.sa/en/locations
+Call log:
+  - navigating to ""https://eviq.sa/en/locations"", waiting until ""networkidle""
+"
